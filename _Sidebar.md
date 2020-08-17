@@ -11,4 +11,4 @@
 * Developer Guide
   * Add as a dependency
   * Creating an addon
-* JavaDocs
+* [JavaDocs](https://topin-mc.github.io/TopIn/)
