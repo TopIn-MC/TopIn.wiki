@@ -2,7 +2,7 @@
 * [Commands & Permissions](https://github.com/TopIn-MC/TopIn/wiki/Commands-&-Permissions)
 * [Config](https://github.com/TopIn-MC/TopIn/wiki/Config)
 ### Medium
-* Data Lists
+* [Data Lists](https://github.com/TopIn-MC/TopIn/wiki/Data-Lists)
 * Getters
   * PlaceholderAPI
   * Skull
