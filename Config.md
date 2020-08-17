@@ -7,6 +7,12 @@ save:
   silent: false # Should it run without any messages?
 # The start number of the leaderboard
 display-top-start-index: 1
+# The list of data lists you want to be ignored (not registered)
+# Example:
+# ignored-data-list:
+# - player_level
+# - player_exp
+ignored-data-list: []
 ```
 ## messages.yml
 ```yaml
