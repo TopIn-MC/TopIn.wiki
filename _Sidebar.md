@@ -4,7 +4,7 @@
 ### Medium
 * [Data Lists](https://github.com/TopIn-MC/TopIn/wiki/Data-Lists)
 * Getters
-  * PlaceholderAPI
+  * [PlaceholderAPI](https://github.com/TopIn-MC/TopIn/wiki/PlaceholderAPI)
   * Skull
   * Sign
 ### Hard
