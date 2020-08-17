@@ -9,6 +9,6 @@
   * [Sign](https://github.com/TopIn-MC/TopIn/wiki/Sign)
 ### Hard
 * Developer Guide
-  * Add as a dependency
+  * [Add as a dependency](https://github.com/TopIn-MC/TopIn/wiki/Add-as-a-dependency)
   * Creating an addon
 * [JavaDocs](https://topin-mc.github.io/TopIn/)
