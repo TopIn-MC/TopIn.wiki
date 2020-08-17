@@ -5,7 +5,7 @@
 * [Data Lists](https://github.com/TopIn-MC/TopIn/wiki/Data-Lists)
 * Getters
   * [PlaceholderAPI](https://github.com/TopIn-MC/TopIn/wiki/PlaceholderAPI)
-  * Skull
+  * [Skull](https://github.com/TopIn-MC/TopIn/wiki/Skull)
   * Sign
 ### Hard
 * Developer Guide
