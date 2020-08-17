@@ -13,3 +13,4 @@
 * **`player_placed_block`**
 * **`player_total_damage`**
 * **`player_total_kill`**
+* **`vault_money`** *requires [Vault](https://www.spigotmc.org/resources/vault.34315/) and an economy plugin*
