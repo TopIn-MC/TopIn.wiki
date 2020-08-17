@@ -6,7 +6,7 @@
 * Getters
   * [PlaceholderAPI](https://github.com/TopIn-MC/TopIn/wiki/PlaceholderAPI)
   * [Skull](https://github.com/TopIn-MC/TopIn/wiki/Skull)
-  * Sign
+  * [Sign](https://github.com/TopIn-MC/TopIn/wiki/Sign)
 ### Hard
 * Developer Guide
   * Add as a dependency
