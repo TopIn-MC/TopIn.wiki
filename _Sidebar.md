@@ -1,6 +1,6 @@
 ### Easy
 * [Commands & Permissions](https://github.com/TopIn-MC/TopIn/wiki/Commands-&-Permissions)
-* Config
+* [Config](https://github.com/TopIn-MC/TopIn/wiki/Config)
 ### Medium
 * Data Lists
 * Getters
