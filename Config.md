@@ -1,0 +1,40 @@
+## config.yml
+```yaml
+# For the saving task
+save:
+  period: 600 # Delay between each calls
+  async: false # Should it run asynchronously ?
+  silent: false # Should it run without any messages?
+# The start number of the leaderboard
+display-top-start-index: 1
+```
+## messages.yml
+```yaml
+prefix: '&f[&aTopIn&f] '
+save: '&eThe database has been saved'
+success: '&aSuccess'
+no-permission: '&cYou don''t have permission to do this'
+player-only: '&cYou should be a player to do this'
+getter-registered: '&aThe getter ''<getter>'' is successfully registered'
+getter-unregistered: '&aThe getter ''<getter>'' is successfully unregistered'
+number-required: '&cNumber is required'
+skull-removed: '&aThe skull is removed'
+skull-required: '&cA skull is required'
+data-list-not-found: '&cThe data list is not found'
+sign-lines:
+- '&6&m               '
+- '&b#<index> &a<name>'
+- '&a<value> <suffix>'
+- '&6&m               '
+sign-removed: '&aThe sign is removed'
+sign-required: '&cA sign is required'
+top-list:
+  header:
+  - '&6=========== &e<data_list> &6==========='
+  footer:
+  - '&6=========== &e<data_list> &6==========='
+  body:
+  - '&a&l#<index> &b<name> &f: &e<value> <suffix>'
+illegal-from-to-number: '&cThe ''to'' number must be higher than the ''from'' number'
+out-of-bound: '&cA number is out-of-bound'
+```
