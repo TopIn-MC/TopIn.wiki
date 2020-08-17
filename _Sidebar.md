@@ -1,0 +1,14 @@
+### Easy
+* Commands & Permissions
+* Config
+### Medium
+* Data Lists
+* Getters
+  * PlaceholderAPI
+  * Skull
+  * Sign
+### Hard
+* Developer Guide
+  * Add as a dependency
+  * Creating an addon
+* JavaDocs
