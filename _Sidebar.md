@@ -1,5 +1,5 @@
 ### Easy
-* Commands & Permissions
+* [Commands & Permissions](https://github.com/TopIn-MC/TopIn/wiki/Commands-&-Permissions)
 * Config
 ### Medium
 * Data Lists
