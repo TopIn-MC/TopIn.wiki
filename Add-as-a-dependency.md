@@ -16,7 +16,7 @@ For Maven:
     <dependency>
       <groupId>me.HSGamer</groupId>
       <artifactId>TopIn</artifactId>
-      <version>1.0-SNAPSHOT</version>
+      <version>VERSION</version>
       <scope>provided</scope>
     </dependency>
   </dependencies>
