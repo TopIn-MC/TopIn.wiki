@@ -13,6 +13,9 @@ display-top-start-index: 1
 # - player_level
 # - player_exp
 ignored-data-list: []
+# The type of storage you want to use
+# Available: YAML, JSON
+storage-type: JSON
 ```
 ## messages.yml
 ```yaml
