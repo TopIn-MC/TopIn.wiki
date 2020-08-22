@@ -6,7 +6,3 @@
 * `%topin_current_value_<datalist>%`
 * `%topin_suffix_<datalist>%`
 * `%topin_display_name_<datalist>%`
-
-### Include
-* `<index>` : the index of the leaderboard (start from 0)
-* `<datalist>` : the name of the data list
