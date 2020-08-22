@@ -5,17 +5,38 @@ save:
   period: 600 # Delay between each calls
   async: false # Should it run asynchronously ?
   silent: false # Should it run without any messages?
+
 # The start number of the leaderboard
 display-top-start-index: 1
+
 # The list of data lists you want to be ignored (not registered)
+# 
 # Example:
 # ignored-data-list:
 # - player_level
 # - player_exp
 ignored-data-list: []
+
 # The type of storage you want to use
 # Available: YAML, JSON
 storage-type: JSON
+
+# Should we also use PlaceholderAPI data lists
+enable-papi-data-list: false
+
+# The list of placeholders to use in PlaceholderAPI data lists
+# The placeholder should have its final value as a number (or else the data list won't update)
+# 
+# The placeholder should not contains % or {} at its end (the plugin will handle it)
+# So "%player_x%" will be "player_x"
+# 
+# Example:
+# enabled-papi-placeholders:
+# - "player_x"
+# - "player_y"
+# - "player_z"
+# - "player_max_health_rounded"
+enabled-papi-placeholders: []
 ```
 ## messages.yml
 ```yaml
