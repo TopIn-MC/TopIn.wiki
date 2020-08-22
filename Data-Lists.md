@@ -14,3 +14,8 @@
 * **`player_total_damage`**
 * **`player_total_kill`**
 * **`vault_money`** *requires [Vault](https://www.spigotmc.org/resources/vault.34315/) and an economy plugin*
+## PlaceholderAPI's Data Lists
+* Check the [config](https://github.com/TopIn-MC/TopIn/wiki/Config#configyml) to know how to enable and setup
+* Once you have done, you can use the data list's name **`placeholderapi_<placeholder>`** to get the data list for that placeholder
+* Example:
+  * **`placeholder_player_x`** for the data list of `%player_x%` (Note that `%player_x%` should be enabled in the [config](https://github.com/TopIn-MC/TopIn/wiki/Config#configyml))
