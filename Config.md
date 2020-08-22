@@ -24,19 +24,15 @@ storage-type: JSON
 # Should we also use PlaceholderAPI data lists
 enable-papi-data-list: false
 
-# The list of placeholders to use in PlaceholderAPI data lists
-# The placeholder should have its final value as a number (or else the data list won't update)
+# This is Placeholder data lists
+# Where you setup the data list for PlaceholderAPI placeholders
+# Note that the placeholder should have its final value as a number (or else the data list won't update)
 # 
-# The placeholder should not contains % or {} at its end (the plugin will handle it)
-# So "%player_x%" will be "player_x"
-# 
-# Example:
-# enabled-papi-placeholders:
-# - "player_x"
-# - "player_y"
-# - "player_z"
-# - "player_max_health_rounded"
-enabled-papi-placeholders: []
+# You can add by adding to the section with the format "<name>: <placeholder>"
+papi-data-list:
+  player_x: '%player_x%'
+  player_y: '%player_y%'
+  player_z: '%player_z%'
 ```
 ## messages.yml
 ```yaml
