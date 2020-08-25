@@ -24,7 +24,7 @@ storage-type: JSON
 # Should we also use PlaceholderAPI data lists
 enable-papi-data-list: false
 
-# This is Placeholder data lists
+# This is PlaceholderAPI data lists
 # Where you setup the data list for PlaceholderAPI placeholders
 # Note that the placeholder should have its final value as a number (or else the data list won't update)
 # 
