@@ -10,6 +10,8 @@
 * **`player_level`**
 * **`player_monster_kill`**
 * **`player_online_time`**
+* **`player_online_minutes`**
+* **`player_online_hours`**
 * **`player_placed_block`**
 * **`player_total_damage`**
 * **`player_total_kill`**
