@@ -1,10 +1,10 @@
 ## Placeholders
 * `%topin_player_<index>_<datalist>%`
 * `%topin_value_<index>_<datalist>%`
-* `%topin_formatted_value_<index>_<datalist>%`
+* `%topin_raw_value_<index>_<datalist>%`
 * `%topin_uuid_<index>_<datalist>%`
 * `%topin_current_top_<datalist>%`
 * `%topin_current_value_<datalist>%`
-* `%topin_current_formatted_value_<datalist>%`
+* `%topin_current_raw_value_<datalist>%`
 * `%topin_suffix_<datalist>%`
 * `%topin_display_name_<datalist>%`
