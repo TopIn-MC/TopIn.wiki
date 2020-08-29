@@ -70,4 +70,6 @@ out-of-bound: '&cA number is out-of-bound'
 * The Suffix of the data lists
 ## format.yml
 * Indicate how the value is shown in the leaderboard and the message
-* See also: https://docs.oracle.com/javase/tutorial/i18n/format/decimalFormat.html
+* See also:
+  * https://docs.oracle.com/javase/tutorial/i18n/format/decimalFormat.html
+  * https://www.baeldung.com/java-decimalformat
