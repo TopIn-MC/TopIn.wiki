@@ -64,3 +64,10 @@ top-list:
 illegal-from-to-number: '&cThe ''to'' number must be higher than the ''from'' number'
 out-of-bound: '&cA number is out-of-bound'
 ```
+## display_name.yml
+* The Display Name of the data lists
+## suffix.yml
+* The Suffix of the data lists
+## format.yml
+* Indicate how the value is shown in the leaderboard and the message
+* See also: https://docs.oracle.com/javase/tutorial/i18n/format/decimalFormat.html
